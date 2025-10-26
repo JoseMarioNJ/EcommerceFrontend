@@ -10,7 +10,7 @@ class AuthController with ChangeNotifier {
   String? get token => _token;
   User? get user => _user;
 
-  final String baseUrl = 'https://app-2024111939.azurewebsites.net/api/auth';
+  final String baseUrl = 'https://app-251026152653.azurewebsites.net/api';
 
   // Login
   Future<bool> login(String username, String password) async {

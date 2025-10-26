@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
 class StockController with ChangeNotifier {
-  final String baseUrl = 'https://TU_BACKEND.azurewebsites.net/api/stock';
+  final String baseUrl = 'https://app-251026152653.azurewebsites.net/api';
   List<Product> _products = [];
 
   List<Product> get products => _products;
